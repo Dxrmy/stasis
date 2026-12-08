@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.kmric.stasis.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "plugin": "dev.kmric.stasis.StasisMixinPlugin",
+  "client": [
+    "ZoomifyMixin",
+    "HostEventsMixin",
+    "PunchyTuningConfigMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

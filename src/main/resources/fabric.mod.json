@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "stasis",
+  "version": "1.1.0",
+  "name": "Stasis",
+  "description": "Dynamic zero-visual-impact idle-hook & tick cache optimizer for Fabric. Puts Zoomify and PolyCompose hooks into stasis when idle and caches Punchy's MixPack lookups per resource reload.",
+  "authors": ["Dxrmy"],
+  "icon": "assets/stasis/icon.png",
+  "environment": "client",
+  "mixins": [
+    "stasis.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": ">=26.3"
+  }
+}
