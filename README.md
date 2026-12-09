@@ -1,6 +1,6 @@
 <div align="center">
 
-# Stasis
+<img width="100%" src="docs/banner.png" alt="Stasis Banner">
 
 <p><b>Stasis</b> is a client-side Fabric optimizer that puts idle mod hooks into stasis and caches per-reload lookups, cutting per-frame and per-tick overhead with zero visual changes.</p>
 
